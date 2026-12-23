@@ -1,0 +1,79 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#0F1E3D"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0078D4"/>
+      <stop offset="50%" stop-color="#00D4FF"/>
+      <stop offset="100%" stop-color="#8661C5"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPurple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8661C5" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#8661C5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Ambient Glows -->
+  <circle cx="220" cy="90" r="220" fill="url(#glowCyan)">
+    <animate attributeName="cx" values="220;260;220" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="230" r="240" fill="url(#glowPurple)">
+    <animate attributeName="cx" values="980;940;980" dur="12s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Subtle Circuit Grid -->
+  <g stroke="#0078D4" stroke-opacity="0.22" stroke-width="1.2">
+    <path d="M40 70 H260 L300 110 H520"/>
+    <path d="M1160 250 H920 L880 210 H680"/>
+    <path d="M80 260 H340 L370 230 H480"/>
+    <path d="M1120 60 H860 L820 100 H720"/>
+  </g>
+
+  <!-- Animated Data Pulses -->
+  <circle r="3.5" fill="#00D4FF">
+    <animateMotion dur="6s" repeatCount="indefinite" path="M40 70 H260 L300 110 H520"/>
+  </circle>
+  <circle r="3.5" fill="#8661C5">
+    <animateMotion dur="7s" repeatCount="indefinite" path="M1160 250 H920 L880 210 H680"/>
+  </circle>
+  <circle r="3" fill="#10B981">
+    <animateMotion dur="5.5s" repeatCount="indefinite" path="M80 260 H340 L370 230 H480"/>
+  </circle>
+
+  <!-- Top & Bottom Accent Lines -->
+  <rect x="0" y="0" width="1200" height="4" rx="2" fill="url(#accentGrad)"/>
+  <rect x="0" y="316" width="1200" height="4" rx="2" fill="url(#accentGrad)"/>
+
+  <!-- Brand Tag -->
+  <rect x="420" y="54" width="360" height="28" rx="14" fill="#0078D4" fill-opacity="0.18" stroke="#00D4FF" stroke-opacity="0.5"/>
+  <text x="600" y="73" text-anchor="middle" fill="#00D4FF" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2.5">
+    ELLIVELTHO | CLOUD &amp; AI ENGINEERING
+  </text>
+
+  <!-- Main Title -->
+  <text x="600" y="154" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="3">
+    ELLIVELTHO BARBOSA
+  </text>
+
+  <!-- Subtitle -->
+  <text x="600" y="198" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="500" letter-spacing="1.2">
+    Microsoft 365 Architecture  |  Cloud Security  |  AI Engineering
+  </text>
+
+  <!-- Status Pill -->
+  <circle cx="492" cy="246" r="5" fill="#10B981">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="608" y="251" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="500">
+    Recife, Brazil  ·  iLand Technology  ·  Zero Trust &amp; Automation
+  </text>
+</svg>
