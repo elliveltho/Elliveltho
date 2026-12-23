@@ -1,0 +1,122 @@
+<svg width="900" height="420" viewBox="0 0 900 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#0F1E3D"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0078D4"/>
+      <stop offset="50%" stop-color="#00D4FF"/>
+      <stop offset="100%" stop-color="#8661C5"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPurple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8661C5" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#8661C5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGreen" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Card Background -->
+  <rect width="900" height="420" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Ambient Glows (moving) -->
+  <circle cx="140" cy="110" r="180" fill="url(#glowCyan)">
+    <animate attributeName="cx" values="140;185;140" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="760" cy="290" r="200" fill="url(#glowPurple)">
+    <animate attributeName="cx" values="760;715;760" dur="12s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="450" cy="160" r="130" fill="url(#glowGreen)">
+    <animate attributeName="cy" values="160;200;160" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Subtle Circuit Grid -->
+  <g stroke="#0078D4" stroke-opacity="0.22" stroke-width="1.2">
+    <path d="M40 90 H200 L240 130 H460"/>
+    <path d="M860 330 H660 L620 290 H500"/>
+    <path d="M80 350 H280 L310 310 H420"/>
+    <path d="M820 70 H600 L560 110 H460"/>
+  </g>
+
+  <!-- Animated Data Pulses -->
+  <circle r="3" fill="#00D4FF">
+    <animateMotion dur="6s" repeatCount="indefinite" path="M40 90 H200 L240 130 H460"/>
+  </circle>
+  <circle r="3" fill="#8661C5">
+    <animateMotion dur="7s" repeatCount="indefinite" path="M860 330 H660 L620 290 H500"/>
+  </circle>
+  <circle r="2.5" fill="#10B981">
+    <animateMotion dur="5.5s" repeatCount="indefinite" path="M80 350 H280 L310 310 H420"/>
+  </circle>
+
+  <!-- Top & Bottom Accent Lines -->
+  <rect x="0" y="0" width="900" height="4" rx="2" fill="url(#accentGrad)"/>
+  <rect x="0" y="416" width="900" height="4" rx="2" fill="url(#accentGrad)"/>
+
+  <!-- Title -->
+  <text x="450" y="66" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="1.5">
+    MICROSOFT 365 &amp; CLOUD ARCHITECTURE
+  </text>
+  <text x="450" y="90" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="1">
+    Identity &#183; Security &#183; Automation &#183; AI Engineering
+  </text>
+
+  <!-- Pillar 1: Microsoft 365 & Identity (Cyan) -->
+  <g transform="translate(25, 130)">
+    <rect x="0" y="0" width="250" height="240" rx="12" fill="#0F1E3D" fill-opacity="0.5" stroke="#00D4FF" stroke-opacity="0.35"/>
+    <g transform="translate(125, 40)">
+      <polygon points="22,0 44,0 54,22 44,44 22,44 12,22" fill="#00D4FF" fill-opacity="0.12" stroke="#00D4FF" stroke-width="1.5" stroke-opacity="0.85">
+        <animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite"/>
+        <animate attributeName="transform" values="translate(0,0);translate(0,-2);translate(0,0)" dur="4s" repeatCount="indefinite"/>
+      </polygon>
+    </g>
+    <text x="125" y="96" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="0.6">Microsoft 365 &amp; Identity</text>
+    <text x="28" y="124" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Entra ID</text>
+    <text x="28" y="148" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Conditional Access</text>
+    <text x="28" y="172" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Microsoft 365 Copilot</text>
+  </g>
+
+  <!-- Pillar 2: Cloud Security & Zero Trust (Purple) -->
+  <g transform="translate(325, 130)">
+    <rect x="0" y="0" width="250" height="240" rx="12" fill="#0F1E3D" fill-opacity="0.5" stroke="#8661C5" stroke-opacity="0.35"/>
+    <g transform="translate(125, 40)">
+      <path d="M27,2 L43,8 L47,22 L38,42 L27,50 L16,42 L7,22 L11,8 Z" fill="#8661C5" fill-opacity="0.12" stroke="#8661C5" stroke-width="1.5" stroke-opacity="0.85">
+        <animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="3.4s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <text x="125" y="96" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="0.6">Cloud Security &amp; Zero Trust</text>
+    <text x="28" y="124" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Microsoft Defender</text>
+    <text x="28" y="148" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Purview &amp; Zero Trust</text>
+    <text x="28" y="172" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Intune / Endpoint</text>
+  </g>
+
+  <!-- Pillar 3: Automation & AI Engineering (Green) -->
+  <g transform="translate(625, 130)">
+    <rect x="0" y="0" width="250" height="240" rx="12" fill="#0F1E3D" fill-opacity="0.5" stroke="#10B981" stroke-opacity="0.35"/>
+    <g transform="translate(125, 40)">
+      <polygon points="28,2 16,26 30,26 22,54 34,26 44,54" fill="#10B981" fill-opacity="0.12" stroke="#10B981" stroke-width="1.5" stroke-opacity="0.85">
+        <animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="2.8s" repeatCount="indefinite"/>
+      </polygon>
+    </g>
+    <text x="125" y="96" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="0.6">Automation &amp; AI Engineering</text>
+    <text x="28" y="124" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">PowerShell &amp; Microsoft Graph</text>
+    <text x="28" y="148" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Python &amp; AI Agents</text>
+    <text x="28" y="172" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">NVIDIA NIM</text>
+  </g>
+
+  <!-- Footer: Status Pulse -->
+  <circle cx="110" cy="398" r="5" fill="#10B981">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="150" y="403" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="500">
+    Online &#183; Zero Trust &#183; Automation
+  </text>
+</svg>
