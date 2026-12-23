@@ -79,7 +79,12 @@
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=elliveltho&show_icons=true&bg_color=0B1120&title_color=00D4FF&icon_color=8661C5&text_color=F8FAFC&border_color=0078D4&hide_border=false" alt="Elliveltho GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=elliveltho&layout=compact&bg_color=0B1120&title_color=00D4FF&text_color=F8FAFC&border_color=0078D4" alt="Top Languages" height="165" />
   <img src="https://streak-stats.demolab.com?user=elliveltho&background=0B1120&border=0078D4&stroke=0078D4&ring=00D4FF&fire=10B981&currStreakLabel=00D4FF&sideLabels=F8FAFC&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8" alt="Elliveltho GitHub Streak" height="165" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=elliveltho&bg_color=0B1120&color=00D4FF&line=8661C5&point=10B981&area=true&hide_border=false&border_color=0078D4" alt="Activity Graph" width="95%" />
 </div>
 
 ---
