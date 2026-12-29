@@ -10,6 +10,11 @@
   Identidade, gestão moderna de endpoints, segurança Zero Trust, governança de dados e automação corporativa em escala.
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/elliveltho-barbosa/"><img src="https://img.shields.io/badge/LinkedIn-Elliveltho_Barbosa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn — Elliveltho Barbosa" /></a>
+  <a href="https://github.com/elliveltho"><img src="https://img.shields.io/badge/GitHub-elliveltho-0B1120?style=for-the-badge&logo=github&logoColor=00D4FF" alt="GitHub — elliveltho" /></a>
+</p>
+
 ---
 
 ## Sobre
@@ -103,7 +108,7 @@
 ---
 
 <p align="center">
-  <strong>Elliveltho Barbosa</strong> &nbsp;·&nbsp; <a href="https://github.com/elliveltho">github.com/elliveltho</a> &nbsp;·&nbsp; Recife, PE, Brasil
+  <strong>Elliveltho Barbosa</strong> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/elliveltho-barbosa/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/elliveltho">github.com/elliveltho</a> &nbsp;·&nbsp; Recife, PE, Brasil
 </p>
 
 <p align="center">
