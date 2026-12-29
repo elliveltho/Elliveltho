@@ -1,0 +1,117 @@
+<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Indicadores do Portfólio e Cobertura de Arquitetura">
+  <defs>
+    <linearGradient id="statsOuterBg" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#0F1E3D"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="leftBar" x1="20" y1="0" x2="440" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0078D4"/>
+      <stop offset="100%" stop-color="#00D4FF"/>
+    </linearGradient>
+    <linearGradient id="rightBar" x1="460" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8661C5"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <radialGradient id="statsGlowLeft" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="statsGlowRight" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8661C5" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#8661C5" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="statsClip">
+      <rect width="900" height="220" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#statsClip)">
+    <!-- Outer Dark Canvas -->
+    <rect width="900" height="220" rx="16" fill="url(#statsOuterBg)"/>
+    <circle cx="190" cy="110" r="175" fill="url(#statsGlowLeft)"/>
+    <circle cx="710" cy="110" r="175" fill="url(#statsGlowRight)"/>
+
+    <!-- Left Card: INDICADORES DO PORTFÓLIO -->
+    <g>
+      <rect x="20" y="18" width="420" height="184" rx="14" fill="#0B1120" fill-opacity="0.68" stroke="#00D4FF" stroke-opacity="0.34" stroke-width="1"/>
+      <rect x="44" y="18" width="372" height="3" rx="1.5" fill="url(#leftBar)"/>
+
+      <!-- Header Icon (Bar Chart) -->
+      <g fill="#00D4FF">
+        <rect x="40" y="42" width="4" height="8" rx="1" fill-opacity="0.7"/>
+        <rect x="46" y="36" width="4" height="14" rx="1"/>
+        <rect x="52" y="39" width="4" height="11" rx="1" fill-opacity="0.85"/>
+      </g>
+      <text x="66" y="47.5" fill="#00D4FF" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="1.2">
+        INDICADORES DO PORTFÓLIO
+      </text>
+      <circle cx="412" cy="43" r="3.5" fill="#10B981">
+        <animate attributeName="opacity" values="1;0.4;1" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+
+      <line x1="40" y1="60" x2="420" y2="60" stroke="#334155" stroke-opacity="0.65" stroke-width="1"/>
+
+      <!-- Row 1 -->
+      <text x="40" y="86" fill="#94A3B8" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="11.8" font-weight="500">Nível Principal:</text>
+      <text x="420" y="86" text-anchor="end" fill="#FBBF24" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="11.8" font-weight="700">MS-102 Administrator Expert</text>
+      <line x1="40" y1="98" x2="420" y2="98" stroke="#1E293B" stroke-width="1"/>
+
+      <!-- Row 2 -->
+      <text x="40" y="118" fill="#94A3B8" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="11.8" font-weight="500">Certificações Microsoft:</text>
+      <text x="420" y="118" text-anchor="end" fill="#38BDF8" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="11.8" font-weight="700">7 Oficiais Ativas</text>
+      <line x1="40" y1="130" x2="420" y2="130" stroke="#1E293B" stroke-width="1"/>
+
+      <!-- Row 3 -->
+      <text x="40" y="150" fill="#94A3B8" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="11.8" font-weight="500">Repositórios Públicos:</text>
+      <text x="420" y="150" text-anchor="end" fill="#F8FAFC" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="11.8" font-weight="700">5 Projetos Auditados</text>
+      <line x1="40" y1="162" x2="420" y2="162" stroke="#1E293B" stroke-width="1"/>
+
+      <!-- Row 4 -->
+      <text x="40" y="182" fill="#94A3B8" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="11.8" font-weight="500">Pipeline DevSecOps:</text>
+      <text x="420" y="182" text-anchor="end" fill="#34D399" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="11.8" font-weight="700">100% Gitleaks Secret Scan</text>
+    </g>
+
+    <!-- Right Card: COBERTURA DE ARQUITETURA -->
+    <g>
+      <rect x="460" y="18" width="420" height="184" rx="14" fill="#0B1120" fill-opacity="0.68" stroke="#8661C5" stroke-opacity="0.38" stroke-width="1"/>
+      <rect x="484" y="18" width="372" height="3" rx="1.5" fill="url(#rightBar)"/>
+
+      <!-- Header Icon (Layers) -->
+      <g stroke="#C4B5FD" stroke-width="1.4" stroke-linejoin="round" fill="none">
+        <polygon points="488,36 497,40 488,44 479,40" fill="#8661C5" fill-opacity="0.3"/>
+        <polyline points="479,44 488,48 497,44"/>
+        <polyline points="479,48 488,52 497,48"/>
+      </g>
+      <text x="507" y="47.5" fill="#C4B5FD" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="1.2">
+        COBERTURA DE ARQUITETURA
+      </text>
+      <circle cx="852" cy="43" r="3.5" fill="#00D4FF">
+        <animate attributeName="opacity" values="1;0.4;1" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+
+      <line x1="480" y1="60" x2="860" y2="60" stroke="#334155" stroke-opacity="0.65" stroke-width="1"/>
+
+      <!-- Row 1 -->
+      <text x="480" y="86" fill="#94A3B8" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="11.6" font-weight="500">Workloads M365:</text>
+      <text x="860" y="86" text-anchor="end" fill="#E2E8F0" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="10.7" font-weight="700">Entra · Intune · EXO · SPO · Purview · Teams</text>
+      <line x1="480" y1="98" x2="860" y2="98" stroke="#1E293B" stroke-width="1"/>
+
+      <!-- Row 2 -->
+      <text x="480" y="118" fill="#94A3B8" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="11.6" font-weight="500">Automação:</text>
+      <text x="860" y="118" text-anchor="end" fill="#34D399" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="11.5" font-weight="700">12 Runbooks PowerShell 7 &amp; Graph</text>
+      <line x1="480" y1="130" x2="860" y2="130" stroke="#1E293B" stroke-width="1"/>
+
+      <!-- Row 3 -->
+      <text x="480" y="150" fill="#94A3B8" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="11.6" font-weight="500">Soluções Customizadas:</text>
+      <text x="860" y="150" text-anchor="end" fill="#38BDF8" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="11.5" font-weight="700">SPFx 1.24 + Microsoft Places</text>
+      <line x1="480" y1="162" x2="860" y2="162" stroke="#1E293B" stroke-width="1"/>
+
+      <!-- Row 4 -->
+      <text x="480" y="182" fill="#94A3B8" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="11.6" font-weight="500">Engenharia de IA:</text>
+      <text x="860" y="182" text-anchor="end" fill="#C4B5FD" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="11.5" font-weight="700">Copilot · Agentes · Multi-LLM</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="219" rx="15.5" stroke="#334155" stroke-opacity="0.45"/>
+</svg>

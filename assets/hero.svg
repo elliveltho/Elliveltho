@@ -1,79 +1,156 @@
-<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Elliveltho Barbosa — Administrador e Arquiteto Microsoft 365">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0B1120"/>
-      <stop offset="55%" stop-color="#0F1E3D"/>
+      <stop offset="52%" stop-color="#0F1E3D"/>
       <stop offset="100%" stop-color="#1E1B4B"/>
     </linearGradient>
-    <linearGradient id="accentGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="heroAccent" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0078D4"/>
-      <stop offset="50%" stop-color="#00D4FF"/>
-      <stop offset="100%" stop-color="#8661C5"/>
+      <stop offset="38%" stop-color="#00D4FF"/>
+      <stop offset="72%" stop-color="#8661C5"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="heroDivider" x1="470" y1="0" x2="730" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0078D4" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#00D4FF" stop-opacity="0.9"/>
+      <stop offset="75%" stop-color="#8661C5" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#8661C5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tagStroke" x1="300" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0078D4" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#00D4FF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#8661C5" stop-opacity="0.55"/>
     </linearGradient>
     <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.28"/>
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#00D4FF" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="glowPurple" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#8661C5" stop-opacity="0.32"/>
+      <stop offset="0%" stop-color="#8661C5" stop-opacity="0.26"/>
       <stop offset="100%" stop-color="#8661C5" stop-opacity="0"/>
     </radialGradient>
+    <radialGradient id="glowEmerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="subtleDots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="16" cy="16" r="0.9" fill="#94A3B8" fill-opacity="0.14"/>
+    </pattern>
+    <clipPath id="heroClip">
+      <rect width="1200" height="320" rx="16"/>
+    </clipPath>
   </defs>
 
-  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <g clip-path="url(#heroClip)">
+    <!-- Background -->
+    <rect width="1200" height="320" rx="16" fill="url(#heroBg)"/>
+    <rect width="1200" height="320" fill="url(#subtleDots)"/>
 
-  <!-- Ambient Glows -->
-  <circle cx="220" cy="90" r="220" fill="url(#glowCyan)">
-    <animate attributeName="cx" values="220;260;220" dur="10s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="980" cy="230" r="240" fill="url(#glowPurple)">
-    <animate attributeName="cx" values="980;940;980" dur="12s" repeatCount="indefinite"/>
-  </circle>
+    <!-- Ambient Glows -->
+    <circle cx="210" cy="80" r="240" fill="url(#glowCyan)">
+      <animate attributeName="cx" values="210;255;210" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="80;105;80" dur="10s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="990" cy="240" r="260" fill="url(#glowPurple)">
+      <animate attributeName="cx" values="990;945;990" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="600" cy="295" r="200" fill="url(#glowEmerald)">
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="8s" repeatCount="indefinite"/>
+    </circle>
 
-  <!-- Subtle Circuit Grid -->
-  <g stroke="#0078D4" stroke-opacity="0.22" stroke-width="1.2">
-    <path d="M40 70 H260 L300 110 H520"/>
-    <path d="M1160 250 H920 L880 210 H680"/>
-    <path d="M80 260 H340 L370 230 H480"/>
-    <path d="M1120 60 H860 L820 100 H720"/>
+    <!-- Subtle Circuit Grid -->
+    <g stroke="#0078D4" stroke-opacity="0.22" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M24 64 H196 L232 100 H360"/>
+      <path d="M24 116 H148 L174 142 H260"/>
+      <path d="M40 258 H220 L256 222 H340"/>
+      <path d="M1176 62 H990 L954 98 H848"/>
+      <path d="M1176 194 H1038 L1006 162 H920"/>
+      <path d="M1160 256 H968 L932 220 H860"/>
+    </g>
+
+    <!-- Circuit Terminal Nodes -->
+    <g fill="#00D4FF" fill-opacity="0.45">
+      <circle cx="360" cy="100" r="2.5"/>
+      <circle cx="260" cy="142" r="2"/>
+      <circle cx="196" cy="64" r="2"/>
+    </g>
+    <g fill="#8661C5" fill-opacity="0.5">
+      <circle cx="848" cy="98" r="2.5"/>
+      <circle cx="920" cy="162" r="2"/>
+      <circle cx="990" cy="62" r="2"/>
+    </g>
+    <g fill="#10B981" fill-opacity="0.48">
+      <circle cx="340" cy="222" r="2.2"/>
+      <circle cx="860" cy="220" r="2.2"/>
+    </g>
+
+    <!-- Animated Data Pulses -->
+    <circle r="3" fill="#00D4FF">
+      <animateMotion dur="6.5s" repeatCount="indefinite" path="M24 64 H196 L232 100 H360"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="6.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="2.8" fill="#8661C5">
+      <animateMotion dur="7.5s" repeatCount="indefinite" path="M1176 62 H990 L954 98 H848"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="7.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="2.6" fill="#10B981">
+      <animateMotion dur="6s" repeatCount="indefinite" path="M40 258 H220 L256 222 H340"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="2.6" fill="#00D4FF">
+      <animateMotion dur="8s" repeatCount="indefinite" path="M1160 256 H968 L932 220 H860"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="8s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Corner Tech Brackets -->
+    <g stroke="#00D4FF" stroke-opacity="0.32" stroke-width="1.5" stroke-linecap="round">
+      <path d="M22 36 V22 H36"/>
+      <path d="M1178 36 V22 H1164"/>
+      <path d="M22 284 V298 H36"/>
+      <path d="M1178 284 V298 H1164"/>
+    </g>
+
+    <!-- Top & Bottom Accent Bars -->
+    <rect x="0" y="0" width="1200" height="4" fill="url(#heroAccent)"/>
+    <rect x="0" y="316" width="1200" height="4" fill="url(#heroAccent)"/>
+
+    <!-- Upper Certification Tag -->
+    <rect x="305" y="44" width="590" height="30" rx="15" fill="#0078D4" fill-opacity="0.16" stroke="url(#tagStroke)" stroke-width="1"/>
+    <circle cx="329" cy="59" r="3" fill="#F59E0B">
+      <animate attributeName="opacity" values="1;0.45;1" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="608" y="63.5" text-anchor="middle" fill="#38BDF8" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.7">
+      MICROSOFT 365 CERTIFIED: ADMINISTRATOR EXPERT (MS-102)
+    </text>
+
+    <!-- Main Title -->
+    <text x="600" y="148" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="3.5">
+      ELLIVELTHO BARBOSA
+    </text>
+
+    <!-- Accent Divider -->
+    <rect x="470" y="165" width="260" height="2" rx="1" fill="url(#heroDivider)"/>
+
+    <!-- Subtitle -->
+    <text x="600" y="200" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="18.5" font-weight="500" letter-spacing="0.4">
+      Administrador e Arquiteto Microsoft 365  |  Segurança &amp; Compliance  |  Automação &amp; IA
+    </text>
+
+    <!-- Bottom Status Bar -->
+    <rect x="266" y="234" width="668" height="34" rx="17" fill="#0B1120" fill-opacity="0.68" stroke="#334155" stroke-opacity="0.72" stroke-width="1"/>
+    <circle cx="298" cy="251" r="8" fill="#10B981" fill-opacity="0.18">
+      <animate attributeName="r" values="6;10;6" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="fill-opacity" values="0.32;0.05;0.32" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="298" cy="251" r="4.2" fill="#10B981">
+      <animate attributeName="opacity" values="1;0.45;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="612" y="255.5" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="12.5" font-weight="500" letter-spacing="0.3">
+      Recife, PE, Brasil  ·  Identidade, Endpoint &amp; Zero Trust  ·  PowerShell 7 &amp; Microsoft Graph
+    </text>
   </g>
 
-  <!-- Animated Data Pulses -->
-  <circle r="3.5" fill="#00D4FF">
-    <animateMotion dur="6s" repeatCount="indefinite" path="M40 70 H260 L300 110 H520"/>
-  </circle>
-  <circle r="3.5" fill="#8661C5">
-    <animateMotion dur="7s" repeatCount="indefinite" path="M1160 250 H920 L880 210 H680"/>
-  </circle>
-  <circle r="3" fill="#10B981">
-    <animateMotion dur="5.5s" repeatCount="indefinite" path="M80 260 H340 L370 230 H480"/>
-  </circle>
-
-  <!-- Top & Bottom Accent Lines -->
-  <rect x="0" y="0" width="1200" height="4" rx="2" fill="url(#accentGrad)"/>
-  <rect x="0" y="316" width="1200" height="4" rx="2" fill="url(#accentGrad)"/>
-
-  <!-- Brand Tag -->
-  <rect x="420" y="54" width="360" height="28" rx="14" fill="#0078D4" fill-opacity="0.18" stroke="#00D4FF" stroke-opacity="0.5"/>
-  <text x="600" y="73" text-anchor="middle" fill="#00D4FF" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2.5">
-    ELLIVELTHO | CLOUD &amp; AI ENGINEERING
-  </text>
-
-  <!-- Main Title -->
-  <text x="600" y="154" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="3">
-    ELLIVELTHO BARBOSA
-  </text>
-
-  <!-- Subtitle -->
-  <text x="600" y="198" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="500" letter-spacing="1.2">
-    Microsoft 365 Architecture  |  Cloud Security  |  AI Engineering
-  </text>
-
-  <!-- Status Pill -->
-  <circle cx="492" cy="246" r="5" fill="#10B981">
-    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
-  </circle>
-  <text x="608" y="251" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="500">
-    Recife, Brazil  ·  iLand Technology  ·  Zero Trust &amp; Automation
-  </text>
+  <!-- Crisp Outer Border -->
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="15.5" stroke="#334155" stroke-opacity="0.45"/>
 </svg>
