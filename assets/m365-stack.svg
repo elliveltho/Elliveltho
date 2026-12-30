@@ -1,0 +1,181 @@
+<svg width="900" height="350" viewBox="0 0 900 350" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tabela periódica da stack Microsoft 365 de Elliveltho Barbosa">
+  <defs>
+    <linearGradient id="stackBg" x1="0" y1="0" x2="900" y2="350" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#0F1E3D"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="stackAccent" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0078D4"/>
+      <stop offset="35%" stop-color="#00D4FF"/>
+      <stop offset="68%" stop-color="#8661C5"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <radialGradient id="stackGlowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="stackGlowPurple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8661C5" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#8661C5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="stackGlowGreen" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="stackDots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="0.8" fill="#94A3B8" fill-opacity="0.11"/>
+    </pattern>
+    <clipPath id="stackClip">
+      <rect width="900" height="350" rx="16"/>
+    </clipPath>
+    <style>
+      .title { font-family: 'Segoe UI', system-ui, Arial, sans-serif; font-size: 15px; font-weight: 800; letter-spacing: 2.2px; fill: #F8FAFC; }
+      .row { font-family: 'Segoe UI', system-ui, Arial, sans-serif; font-size: 10.2px; font-weight: 700; letter-spacing: 1.5px; }
+      .sym { font-family: 'Segoe UI', system-ui, Arial, sans-serif; font-size: 25px; font-weight: 800; }
+      .name { font-family: 'Segoe UI', system-ui, Arial, sans-serif; font-size: 11.5px; font-weight: 600; fill: #E2E8F0; }
+      .num { font-family: 'Segoe UI', system-ui, Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #94A3B8; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#stackClip)">
+    <!-- Background & Ambient Glows -->
+    <rect width="900" height="350" rx="16" fill="url(#stackBg)"/>
+    <rect width="900" height="350" fill="url(#stackDots)"/>
+    <circle cx="160" cy="100" r="180" fill="url(#stackGlowCyan)"/>
+    <circle cx="470" cy="195" r="200" fill="url(#stackGlowPurple)"/>
+    <circle cx="760" cy="290" r="185" fill="url(#stackGlowGreen)"/>
+
+    <!-- Top Accent Bar -->
+    <rect x="0" y="0" width="900" height="3.5" fill="url(#stackAccent)"/>
+
+    <!-- Header -->
+    <text x="450" y="33" text-anchor="middle" class="title">TABELA PERIÓDICA · MICROSOFT 365</text>
+
+    <!-- Linha 1: Identidade & Segurança (Ciano) -->
+    <circle cx="24" cy="53.5" r="2.8" fill="#00D4FF"/>
+    <text x="34" y="57" class="row" fill="#00D4FF">IDENTIDADE &amp; SEGURANÇA</text>
+    <line x1="226" y1="53.5" x2="880" y2="53.5" stroke="#00D4FF" stroke-opacity="0.2" stroke-width="1"/>
+    <g>
+      <rect x="20" y="66" width="160" height="68" rx="10" fill="#0F1E3D" fill-opacity="0.78" stroke="#00D4FF" stroke-opacity="0.45" stroke-width="1">
+        <animate attributeName="stroke-opacity" values="0.28;0.88;0.28" dur="4s" begin="0s" repeatCount="indefinite"/>
+      </rect>
+      <text x="34" y="102" class="sym" fill="#00D4FF">En</text>
+      <text x="34" y="122" class="name">Microsoft Entra ID</text>
+      <text x="168" y="83" text-anchor="end" class="num">01</text>
+
+      <rect x="195" y="66" width="160" height="68" rx="10" fill="#0F1E3D" fill-opacity="0.78" stroke="#00D4FF" stroke-opacity="0.45" stroke-width="1">
+        <animate attributeName="stroke-opacity" values="0.28;0.88;0.28" dur="4s" begin="0.3s" repeatCount="indefinite"/>
+      </rect>
+      <text x="209" y="102" class="sym" fill="#00D4FF">In</text>
+      <text x="209" y="122" class="name">Microsoft Intune</text>
+      <text x="343" y="83" text-anchor="end" class="num">02</text>
+
+      <rect x="370" y="66" width="160" height="68" rx="10" fill="#0F1E3D" fill-opacity="0.78" stroke="#00D4FF" stroke-opacity="0.45" stroke-width="1">
+        <animate attributeName="stroke-opacity" values="0.28;0.88;0.28" dur="4s" begin="0.6s" repeatCount="indefinite"/>
+      </rect>
+      <text x="384" y="102" class="sym" fill="#00D4FF">Df</text>
+      <text x="384" y="122" class="name">Defender XDR</text>
+      <text x="518" y="83" text-anchor="end" class="num">03</text>
+
+      <rect x="545" y="66" width="160" height="68" rx="10" fill="#0F1E3D" fill-opacity="0.78" stroke="#00D4FF" stroke-opacity="0.45" stroke-width="1">
+        <animate attributeName="stroke-opacity" values="0.28;0.88;0.28" dur="4s" begin="0.9s" repeatCount="indefinite"/>
+      </rect>
+      <text x="559" y="102" class="sym" fill="#00D4FF">Pv</text>
+      <text x="559" y="122" class="name">Microsoft Purview</text>
+      <text x="693" y="83" text-anchor="end" class="num">04</text>
+
+      <rect x="720" y="66" width="160" height="68" rx="10" fill="#0F1E3D" fill-opacity="0.78" stroke="#00D4FF" stroke-opacity="0.45" stroke-width="1">
+        <animate attributeName="stroke-opacity" values="0.28;0.88;0.28" dur="4s" begin="1.2s" repeatCount="indefinite"/>
+      </rect>
+      <text x="734" y="102" class="sym" fill="#00D4FF">Zt</text>
+      <text x="734" y="122" class="name">Zero Trust</text>
+      <text x="868" y="83" text-anchor="end" class="num">05</text>
+    </g>
+
+    <!-- Linha 2: Colaboração & Nuvem (Roxo) -->
+    <circle cx="24" cy="149.5" r="2.8" fill="#A78BFA"/>
+    <text x="34" y="153" class="row" fill="#A78BFA">COLABORAÇÃO &amp; NUVEM</text>
+    <line x1="206" y1="149.5" x2="880" y2="149.5" stroke="#8661C5" stroke-opacity="0.22" stroke-width="1"/>
+    <g>
+      <rect x="20" y="162" width="160" height="68" rx="10" fill="#0F1E3D" fill-opacity="0.78" stroke="#8661C5" stroke-opacity="0.48" stroke-width="1">
+        <animate attributeName="stroke-opacity" values="0.28;0.92;0.28" dur="4s" begin="0.15s" repeatCount="indefinite"/>
+      </rect>
+      <text x="34" y="198" class="sym" fill="#C4B5FD">Ex</text>
+      <text x="34" y="218" class="name">Exchange Online</text>
+      <text x="168" y="179" text-anchor="end" class="num">06</text>
+
+      <rect x="195" y="162" width="160" height="68" rx="10" fill="#0F1E3D" fill-opacity="0.78" stroke="#8661C5" stroke-opacity="0.48" stroke-width="1">
+        <animate attributeName="stroke-opacity" values="0.28;0.92;0.28" dur="4s" begin="0.45s" repeatCount="indefinite"/>
+      </rect>
+      <text x="209" y="198" class="sym" fill="#C4B5FD">Sp</text>
+      <text x="209" y="218" class="name">SharePoint Online</text>
+      <text x="343" y="179" text-anchor="end" class="num">07</text>
+
+      <rect x="370" y="162" width="160" height="68" rx="10" fill="#0F1E3D" fill-opacity="0.78" stroke="#8661C5" stroke-opacity="0.48" stroke-width="1">
+        <animate attributeName="stroke-opacity" values="0.28;0.92;0.28" dur="4s" begin="0.75s" repeatCount="indefinite"/>
+      </rect>
+      <text x="384" y="198" class="sym" fill="#C4B5FD">Tm</text>
+      <text x="384" y="218" class="name">Microsoft Teams</text>
+      <text x="518" y="179" text-anchor="end" class="num">08</text>
+
+      <rect x="545" y="162" width="160" height="68" rx="10" fill="#0F1E3D" fill-opacity="0.78" stroke="#8661C5" stroke-opacity="0.48" stroke-width="1">
+        <animate attributeName="stroke-opacity" values="0.28;0.92;0.28" dur="4s" begin="1.05s" repeatCount="indefinite"/>
+      </rect>
+      <text x="559" y="198" class="sym" fill="#C4B5FD">Pl</text>
+      <text x="559" y="218" class="name">Microsoft Places</text>
+      <text x="693" y="179" text-anchor="end" class="num">09</text>
+
+      <rect x="720" y="162" width="160" height="68" rx="10" fill="#0F1E3D" fill-opacity="0.78" stroke="#8661C5" stroke-opacity="0.48" stroke-width="1">
+        <animate attributeName="stroke-opacity" values="0.28;0.92;0.28" dur="4s" begin="1.35s" repeatCount="indefinite"/>
+      </rect>
+      <text x="734" y="198" class="sym" fill="#C4B5FD">Az</text>
+      <text x="734" y="218" class="name">Microsoft Azure</text>
+      <text x="868" y="179" text-anchor="end" class="num">10</text>
+    </g>
+
+    <!-- Linha 3: Automação & IA (Esmeralda) -->
+    <circle cx="24" cy="245.5" r="2.8" fill="#34D399"/>
+    <text x="34" y="249" class="row" fill="#34D399">AUTOMAÇÃO &amp; IA</text>
+    <line x1="166" y1="245.5" x2="880" y2="245.5" stroke="#10B981" stroke-opacity="0.2" stroke-width="1"/>
+    <g>
+      <rect x="20" y="258" width="160" height="68" rx="10" fill="#0F1E3D" fill-opacity="0.78" stroke="#10B981" stroke-opacity="0.45" stroke-width="1">
+        <animate attributeName="stroke-opacity" values="0.28;0.90;0.28" dur="4s" begin="0.3s" repeatCount="indefinite"/>
+      </rect>
+      <text x="34" y="294" class="sym" fill="#34D399">Ps</text>
+      <text x="34" y="314" class="name">PowerShell 7</text>
+      <text x="168" y="275" text-anchor="end" class="num">11</text>
+
+      <rect x="195" y="258" width="160" height="68" rx="10" fill="#0F1E3D" fill-opacity="0.78" stroke="#10B981" stroke-opacity="0.45" stroke-width="1">
+        <animate attributeName="stroke-opacity" values="0.28;0.90;0.28" dur="4s" begin="0.6s" repeatCount="indefinite"/>
+      </rect>
+      <text x="209" y="294" class="sym" fill="#34D399">Gr</text>
+      <text x="209" y="314" class="name">Microsoft Graph</text>
+      <text x="343" y="275" text-anchor="end" class="num">12</text>
+
+      <rect x="370" y="258" width="160" height="68" rx="10" fill="#0F1E3D" fill-opacity="0.78" stroke="#10B981" stroke-opacity="0.45" stroke-width="1">
+        <animate attributeName="stroke-opacity" values="0.28;0.90;0.28" dur="4s" begin="0.9s" repeatCount="indefinite"/>
+      </rect>
+      <text x="384" y="294" class="sym" fill="#34D399">Pn</text>
+      <text x="384" y="314" class="name">PnP.PowerShell</text>
+      <text x="518" y="275" text-anchor="end" class="num">13</text>
+
+      <rect x="545" y="258" width="160" height="68" rx="10" fill="#0F1E3D" fill-opacity="0.78" stroke="#10B981" stroke-opacity="0.45" stroke-width="1">
+        <animate attributeName="stroke-opacity" values="0.28;0.90;0.28" dur="4s" begin="1.2s" repeatCount="indefinite"/>
+      </rect>
+      <text x="559" y="294" class="sym" fill="#34D399">Pa</text>
+      <text x="559" y="314" class="name">Power Automate</text>
+      <text x="693" y="275" text-anchor="end" class="num">14</text>
+
+      <rect x="720" y="258" width="160" height="68" rx="10" fill="#0F1E3D" fill-opacity="0.78" stroke="#10B981" stroke-opacity="0.45" stroke-width="1">
+        <animate attributeName="stroke-opacity" values="0.28;0.90;0.28" dur="4s" begin="1.5s" repeatCount="indefinite"/>
+      </rect>
+      <text x="734" y="294" class="sym" fill="#34D399">Cp</text>
+      <text x="734" y="314" class="name">M365 Copilot</text>
+      <text x="868" y="275" text-anchor="end" class="num">15</text>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="0.5" y="0.5" width="899" height="349" rx="15.5" stroke="#334155" stroke-opacity="0.45"/>
+</svg>

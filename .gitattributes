@@ -1,0 +1,6 @@
+# Normalização padrão de quebras de linha e arquivos binários
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.svg text eol=lf
+*.png binary
+*.jpg binary

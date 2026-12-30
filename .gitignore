@@ -12,3 +12,7 @@
 # Arquivos de sistema operacional
 .DS_Store
 Thumbs.db
+
+# Diretórios de saída e artefatos gerados por workflows
+dist/
+output/
